@@ -1,6 +1,6 @@
 # Cardwise
 
-[![CI](https://github.com/anshumantewary-pm/-Advisors-Consulting-Services-by-Master-Card/actions/workflows/ci.yml/badge.svg)](https://github.com/anshumantewary-pm/-Advisors-Consulting-Services-by-Master-Card/actions/workflows/ci.yml)
+[![CI](https://github.com/anshumantewary-pm/CardwisePaymentsAdvisory/actions/workflows/ci.yml/badge.svg)](https://github.com/anshumantewary-pm/CardwisePaymentsAdvisory/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)
 ![Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
@@ -35,7 +35,7 @@ Top opportunities
 
 | What | How | Link |
 |---|---|---|
-| **Web workbench, hosted** | Live once this repository's `main` branch deploys to GitHub Pages | `https://anshumantewary-pm.github.io/-Advisors-Consulting-Services-by-Master-Card/` |
+| **Web workbench, hosted** | Live once this repository's `main` branch deploys to GitHub Pages | `https://anshumantewary-pm.github.io/CardwisePaymentsAdvisory/` |
 | **Web workbench, local** | `scripts/build_site.sh --serve` | http://localhost:8000 |
 | **Command line** | `cardwise --help` | terminal |
 | **Python** | `import cardwise` | notebook or service |
@@ -43,8 +43,8 @@ Top opportunities
 First-time setup:
 
 ```bash
-git clone https://github.com/anshumantewary-pm/-Advisors-Consulting-Services-by-Master-Card.git
-cd -Advisors-Consulting-Services-by-Master-Card
+git clone https://github.com/anshumantewary-pm/CardwisePaymentsAdvisory.git
+cd CardwisePaymentsAdvisory
 pip install -e ".[dev]"
 ```
 
