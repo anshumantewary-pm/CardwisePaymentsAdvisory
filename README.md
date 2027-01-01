@@ -31,6 +31,8 @@ Top opportunities
     $701.5K  Raise active rate
 ```
 
+![Cardwise dashboard: headline figures, revenue to profit, range check and sized opportunities](docs/dashboard.png)
+
 ## How to launch
 
 | What | How | Link |

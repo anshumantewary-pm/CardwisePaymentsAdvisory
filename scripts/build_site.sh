@@ -10,6 +10,11 @@ mkdir -p site
 cp web/*.html site/
 cp dist/*.whl site/
 cp -r examples site/examples
+# Results for the sample portfolios, so the dashboard shows before Python has loaded.
+mkdir -p site/samples
+for name in portfolio-review portfolio-review-premium; do
+  python -m cardwise review "examples/$name.json" --json > "site/samples/$name.json"
+done
 wheel=$(basename dist/*.whl)
 version=$(python -c "import cardwise; print(cardwise.__version__)")
 printf '{"wheel": "%s", "version": "%s"}\n' "$wheel" "$version" > site/manifest.json

@@ -2,6 +2,12 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- **Web**: new dashboard home page driven by `review` (headline figures, revenue to profit, range check, sized opportunities), for the sample portfolios or your own data. Tool results show as tiles, tables and bars, with the plain text still available. Tool search, collapsible menu, phone layout, and a light theme by default with a dark switch.
+
 ## [0.1.0] - 2026-11-22
 
 First release.
